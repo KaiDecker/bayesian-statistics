@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-Student-prepared study materials for **Bayesian Statistics** at Beijing Forestry University, based on the course taught by **Liang Fang (方良)**, Department of Statistics, School of Economics and Management. The materials include course notes, blackboard transcriptions, worked exercises, and an exam reference, written in Chinese and typeset with LaTeX.
+Student-prepared study materials for **Bayesian Statistics** at Beijing Forestry University, based on the course taught by **Liang Fang**, Department of Statistics, School of Economics and Management. The materials include course notes, blackboard transcriptions, worked exercises, and an exam reference, written in Chinese and typeset with LaTeX.
 
 This is an independent study resource, not an official university or instructor publication. Lecture slides, textbook files, and original classroom photographs are not included. The blackboard transcription directory contains a source index and photo manifest for local cross-checking; those references do not make the photographs available in this repository.
 
