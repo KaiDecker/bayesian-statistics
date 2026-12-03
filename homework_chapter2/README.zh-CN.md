@@ -1,6 +1,8 @@
 # 第二章习题解答
 
-[English](README.md)
+[English](README.md) · [仓库首页](../README.zh-CN.md)
+
+[阅读 PDF](main.pdf) · [编辑 LaTeX 源码](main.tex)
 
 本目录收录第二章 2.1–2.10 习题解答，使用独立 LaTeX 源文件排版。解答依次展示似然函数、先验、后验核、归一化或分布识别，以及题目要求的估计或推断结果。
 

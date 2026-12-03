@@ -1,6 +1,8 @@
 # Chapter 2 Exercises
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · [Repository overview](../README.md)
+
+[Read the PDF](main.pdf) · [Edit the LaTeX source](main.tex)
 
 Worked solutions for Chapter 2 exercises 2.1–2.10, typeset from a standalone LaTeX source. Solutions show the likelihood, prior, posterior kernel, normalization or distribution identification, and the requested estimate or inference result.
 

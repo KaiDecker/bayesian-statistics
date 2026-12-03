@@ -1,6 +1,8 @@
 # Chapter 1 Exercises
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · [Repository overview](../README.md)
+
+[Read the PDF](main.pdf) · [Edit the LaTeX source](main.tex)
 
 Selected worked solutions for Chapter 1, typeset from a standalone LaTeX source. The solutions follow the classroom sequence: likelihood, prior distribution or density, posterior kernel, posterior distribution, and the requested quantity.
 

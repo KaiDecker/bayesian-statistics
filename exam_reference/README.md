@@ -1,6 +1,8 @@
 # Exam Reference
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · [Repository overview](../README.md)
+
+[Read the PDF](main.pdf) · [Edit the LaTeX source](main.tex)
 
 A compact reference for Bayesian Statistics Chapters 1 and 2. The PDF is three A4 pages: two pages of formula summaries and one page for the textbook's joint normal mean-variance model. It is designed as a study and hand-copy reference, not as a one-page exam sheet.
 

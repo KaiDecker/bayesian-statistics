@@ -1,6 +1,8 @@
 # 考试速查稿
 
-[English](README.md)
+[English](README.md) · [仓库首页](../README.zh-CN.md)
+
+[阅读 PDF](main.pdf) · [编辑 LaTeX 源码](main.tex)
 
 这是《贝叶斯统计》第一、二章的公式速查稿。PDF 共三页 A4：前两页为公式汇总，第三页为教材中的正态均值与方差均未知联合模型。它用于复习和手抄参考，不是压缩成一页的考场成品。
 

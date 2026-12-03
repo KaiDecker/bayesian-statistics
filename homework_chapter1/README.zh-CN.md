@@ -1,6 +1,8 @@
 # 第一章习题解答
 
-[English](README.md)
+[English](README.md) · [仓库首页](../README.zh-CN.md)
+
+[阅读 PDF](main.pdf) · [编辑 LaTeX 源码](main.tex)
 
 本目录为第一章部分习题解答，使用独立 LaTeX 源文件排版。解题按课堂习惯依次写似然函数、先验分布或密度、后验核、后验分布及题目所求量。
 
